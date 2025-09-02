@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Real-time Log Viewer</title>
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <h1>Real-time Log Viewer</h1>
+  <pre id="log"></pre>
+
+  <script>
+    const socket = io();
+    const log = document.getElementById("log");
+
+    const appendLine = (line) => {
+      log.textContent += line + "\n";
+      log.scrollTop = log.scrollHeight;
+    };
+
+    socket.on("init-lines", (lines) => appendLine(lines.join("\n")));
+    socket.on("file-line", appendLine);
+    socket.on("file-error", (err) => appendLine("[Error] " + err));
+  </script>
+</body>
+</html>

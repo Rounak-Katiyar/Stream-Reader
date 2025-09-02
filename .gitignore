@@ -1,0 +1,44 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+*.log.*
+
+# Dependency directories
+jspm_packages/
+
+# Build output
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+
+# NPM package-lock files
+package-lock.json
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Serverless deployment directories
+.serverless/
+
+# Yarn Integrity file
+.yarn-integrity
+
+# SASS/SCSS cache
+.sass-cache/
